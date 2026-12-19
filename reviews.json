@@ -3,34 +3,34 @@
   "category": "Website designer in Rajkot, Gujarat",
   "address": "Cosmo Complex, 314, Kalavad Rd, near Mahila College Chowk, Janata Society, Sardarnagar, Rajkot, Gujarat 360001",
   "phone": "+91 79905 90007",
-  "rating": 4.5,
-  "total_reviews": 2,
-  "google_maps_url": "https://www.google.com/search?q=Golden+Sparrow+SofTech+Rajkot",
+  "rating": 4.7,
+  "total_reviews": 3,
+  "google_maps_url": "https://www.google.com/search?sca_esv=9945db8df2b1c573&sxsrf=AKL5yDjwYZhgGY0F3YCJ3bHu6ep0gYmE-w%3A1797678330125&q=Golden%20Sparrow%20SofTech&stick=H4sIAAAAAAAAAONgU1I1qDC2NLVMTjJPNU42TbFIMkqzMqgwN042TzNIM0hJTTYxSzUxWcQq5p6fk5KapxBckFhUlF-uEJyfFpKanAEACLXaiEIAAAA&mat=CdmGEzbjzum9&ved=2ahUKEwij7aXSqd-YAxWxzzgGHX_GPUEQrMcEegQIHRAC",
   "write_review_url": "https://www.google.com/search?q=Golden+Sparrow+SofTech+Rajkot#lrd=0x0:0x0,3,,,",
   "reviews": [
     {
-      "author_name": "Kishan Patel",
-      "author_photo": "img/testimonial-1.jpg",
+      "author_name": "Amit Patel",
+      "author_photo": "",
       "rating": 5,
-      "relative_time_description": "a month ago",
-      "text": "Exceptional website development and custom software solutions! Golden Sparrow SofTech delivered our business web application ahead of schedule with high performance and responsive design. Highly recommend their IT expertise in Rajkot.",
-      "badge": "Local Guide"
+      "relative_time_description": "5 weeks ago",
+      "text": "Golden Sparrow Softech provides excellent service with a highly professional and knowledgeable team. Their work quality, customer support, and commitment to client satisfaction are truly impressive. They understand customer requirements very well and deliver reliable solutions with great attention to detail. It was a wonderful experience. Highly recommended to anyone looking for quality IT and software services.",
+      "badge": "Google Verified"
     },
     {
-      "author_name": "Ravi Solanki",
-      "author_photo": "img/testimonial-2.jpg",
+      "author_name": "Kaushal Tanti",
+      "author_photo": "",
       "rating": 5,
-      "relative_time_description": "2 months ago",
-      "text": "Very professional team for custom CRM & ERP development and web design. Their support and attention to detail are amazing. Great experience working with them!",
-      "badge": "Verified Client"
+      "relative_time_description": "40 weeks ago",
+      "text": "Best service.",
+      "badge": "Google Verified"
     },
     {
-      "author_name": "Harshil Mehta",
-      "author_photo": "img/testimonial-3.jpg",
-      "rating": 5,
-      "relative_time_description": "3 months ago",
-      "text": "Best IT consultancy and custom software development company in Rajkot. Smooth communication, top-tier engineering, and great support throughout the project.",
-      "badge": "Verified Review"
+      "author_name": "Raj Kathrotiya",
+      "author_photo": "",
+      "rating": 4,
+      "relative_time_description": "15 Dec 2025",
+      "text": "GoldenSparrowSofTech did an amazing job on my website! Professional, creative, and delivered on time. Highly recommended for quality web development.",
+      "badge": "Google Verified"
     }
   ]
 }

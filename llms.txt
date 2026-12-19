@@ -1,0 +1,28 @@
+# Golden Sparrow SofTech
+
+> Golden Sparrow SofTech is an IT & Software Engineering company based in Mavdi, Rajkot, Gujarat, India. We build custom web applications, mobile apps, enterprise software, cloud solutions, and digital products for startups and businesses.
+
+## Core Services
+- **Custom Software Development**: Tailored enterprise and SaaS applications engineered for scale and reliability.
+- **Web Development**: Responsive, SEO-friendly websites, e-commerce platforms, and modern web apps.
+- **Mobile App Development**: Native and cross-platform iOS and Android applications.
+- **UI/UX Design**: User-centered interfaces and digital product design.
+- **IT Consulting & Cloud Solutions**: Architecture, deployment, and ongoing technical support.
+
+## Key Pages
+- [Home](https://goldensparrowsoftech.com/): Overview of Golden Sparrow SofTech, services, and client value.
+- [About Us](https://goldensparrowsoftech.com/about.html): Company mission, background, and engineering standards.
+- [Services](https://goldensparrowsoftech.com/service.html): Detailed breakdown of software and IT services.
+- [Pricing](https://goldensparrowsoftech.com/price.html): Transparent service plans and engagement models.
+- [Features](https://goldensparrowsoftech.com/feature.html): Why choose Golden Sparrow SofTech.
+- [Team](https://goldensparrowsoftech.com/team.html): Leadership and engineering team.
+- [Testimonials](https://goldensparrowsoftech.com/testimonial.html): Client reviews and feedback.
+- [Blog](https://goldensparrowsoftech.com/blog.html): Technology insights and engineering articles.
+- [Request a Quote](https://goldensparrowsoftech.com/quote.html): Project estimation and inquiry form.
+- [Contact](https://goldensparrowsoftech.com/contact.html): Location, phone, and email details.
+
+## Contact & Entity Details
+- **Address**: Mavdi, Rajkot, Gujarat, India
+- **Phone**: +91 79905 90007
+- **Email**: goldensparrowsoftech@gmail.com
+- **Social**: Twitter (@golden_sparrow9), Instagram (@goldensparrowsoftech)
